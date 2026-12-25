@@ -6,6 +6,24 @@ This document records the version history of Weijian. Each version includes both
 
 ---
 
+## v2.0.613 (2026-11-29)
+
+### 中文
+
+- **首页左边缘右滑打开侧边栏**：不用再点左下角按钮，从屏幕左边缘向右滑动即可打开空间侧边栏
+- **笔记本内新建笔记**：进入笔记本后，空态与列表底部都提供「新建笔记」按钮，新笔记直接归入当前笔记本
+- **开屏图标停留缩短**：开屏动画中图标停留时间减少三分之一，进入首页更快
+- **去掉多余提示与入口**：空态不再显示「点右下角 + 写下第一条」；笔记本列表移除「外观定制」入口按钮
+- **设置页更紧凑**：按钮之间的间隙收紧，一屏能看更多选项
+
+### English
+
+- **Swipe from the left edge to open the drawer**: no need to tap the bottom-left button — swipe right from the left edge of the home screen to open the space drawer
+- **New note inside a notebook**: once inside a notebook, both the empty state and the end of the list offer a "New note" button that creates the note in the current notebook
+- **Shorter splash hold**: the icon stays on the splash screen for one third less time, so you reach the home screen sooner
+- **Less clutter**: the empty-state hint "tap + at the bottom right to write your first note" is gone; the "Appearance" entry is removed from the notebook list
+- **Tighter settings page**: smaller gaps between buttons so more options fit on one screen
+
 ## v2.0.612 (2026-11-21)
 
 ### 中文

@@ -4,7 +4,7 @@
 
 ### 极简生活记录 | Minimalist Life Log
 
-[![Version](https://img.shields.io/badge/version-2.0.550-blue.svg)](https://github.com/tourisain/weijian/releases)
+[![Version](https://img.shields.io/badge/version-2.0.613-blue.svg)](https://github.com/tourisain/weijian/releases)
 [![Platform](https://img.shields.io/badge/platform-Android_8.0+-green.svg)](https://github.com/tourisain/weijian/releases)
 [![Language](https://img.shields.io/badge/language-Kotlin-purple.svg)](https://kotlinlang.org)
 [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue.svg)](LICENSE)
@@ -18,10 +18,19 @@
 
 ---
 
-## 为什么选择微简 | Why Weijian
+## 界面预览 | Screenshots
 
-<!-- 截图占位：请添加 4 张界面截图 -->
-<!-- ![截图1](screenshots/01.png) ![截图2](screenshots/02.png) -->
+| 首页 · 笔记列表 | 新建笔记 · 选择模板 | 富文本编辑器 |
+|:---:|:---:|:---:|
+| <img src="screenshots/01_home.png" width="230" alt="首页 · 笔记列表" /> | <img src="screenshots/02_templates.png" width="230" alt="新建笔记 · 选择模板" /> | <img src="screenshots/03_editor.png" width="230" alt="富文本编辑器" /> |
+| **首页** — 笔记列表与分段入口 | **新建笔记** — 内置模板一键套用 | **编辑器** — 所见即所得富文本 |
+
+| 阅读预览 | 格式面板 |
+|:---:|:---:|
+| <img src="screenshots/04_preview.png" width="230" alt="阅读预览" /> | <img src="screenshots/05_format.png" width="230" alt="格式面板" /> |
+| **阅读预览** — 纸感排版与清晰层级 | **格式面板** — 标题、列表、引用、代码块等一键套用 |
+
+## 为什么选择微简 | Why Weijian
 
 ### 永久免费 | Free Forever
 
@@ -35,9 +44,9 @@ No paid tier, no activation code, no account registration. Every feature is unlo
 | 永久免费 | ✅ | 多数有订阅 |
 | 无广告 SDK | ✅ | 多数有 |
 | 无统计追踪 SDK | ✅ | 多数有 |
-| 应用自身声明权限 | **4 项** | 10-20+ |
+| 应用自身声明权限 | **5 项** | 10-20+ |
 | 数据本地存储 | ✅ | 部分云端 |
-| WebDAV 自主云备份 | ✅ | 少数 |
+| Markdown 导入 / 导出 | ✅ | 部分 |
 | 离线可用 | ✅ | 需登录 |
 | 源码开放 | 源码公开，可学习、修改、再分发，禁止商用 | 部分开源 |
 
@@ -47,63 +56,71 @@ No paid tier, no activation code, no account registration. Every feature is unlo
 
 ### 核心功能
 
-#### 笔记本 · 分区 · 页面
+#### 笔记组织
 - **三层结构** — 笔记本 → 分区 → 页面，笔记归位清晰
-- **书架视图** — 跨笔记本总览，笔记数与最近更新时间一屏可见
-- **今日流** — 今日笔记按时间聚合，快速回顾
-- **全局搜索** — 跨笔记本检索标题与正文
-- **收藏 / 归档** — 常用内容置顶收藏，历史内容归档
+- **分段视图** — 全部 / 笔记本 / 标签 / 收藏 / 私密 / 回顾 / 回收站，一屏切换
+- **侧边栏** — 从首页左边缘向右滑动（或点左下角按钮）打开空间侧边栏
+- **全局搜索** — 跨笔记本检索标题与正文，支持 `#标签` 与 `^块` 过滤
+- **标签** — 给笔记加 `#标签`，按标签归类
+- **双向链接 · 关系图** — 用 `[[` 链接笔记，自动生成关系图，并列出「提到但未链接」的笔记
+- **笔记封面** — 给笔记设置封面图
 - **版本历史** — 误改可回滚到保存前的版本
+- **回顾** — 今天 / 近 7 天 / 近 30 天的记录与统计：字数、连续天数、阅读时长
+- **回收站** — 删除的笔记先进回收站，可恢复；过期自动清理
 
 #### 编辑器
-- **富文本工具栏** — 粗体 / 斜体 / 下划线 / 删除线 / 标题 / 待办 / 有序无序列表 / 引用 / 代码块 / 分割线
+- **富文本工具栏** — 粗体 / 斜体 / 下划线 / 删除线 / 标题 / 待办清单 / 有序无序列表 / 引用 / 代码块 / 分割线 / 链接 / 表格 / 图片
 - **所见即所得预览** — 编辑时实时渲染标记，光标永不偏移
+- **格式可叠加** — 同一段文字可任意叠加多种格式，每层独立开关、逐层取消；未选文字时按钮作用于整篇正文
 - **事务化保存** — 仅内容真正变化时才落库，400ms 防抖 + 切后台立即冲刷
 - **撤销 / 重做** — 100 步历史栈，分支操作自动清空重做
 - **智能粘贴与输入法保护** — 组合输入期间不丢字
+- **分享与导出** — 图片 / PDF（自动分页）/ Markdown / 纯文本，也可导出为 .md 文件
 
 #### 手写 · 附件 · 模板
 - **手写板** — 自由笔迹、颜色 / 粗细调节、撤销重做，可直接存为笔记
 - **附件** — 图片与任意文件，统一挂到笔记上
 - **便签模板** — 内置多种模板，新建即套用
-- **杂志式排版** — 纸感底纹、衬线标题、克制的圆角与图标
+- **纸感设计** — 纸感底纹、衬线标题、克制的圆角与图标
 
 #### 备份与恢复
-- **本地备份** — 一键导出 / 导入，保留最近 10 个历史版本
-- **WebDAV 云备份** — 自动 / 手动备份到你自己的 WebDAV 服务器，配置仅存本机
-- **恢复前预览** — 恢复前查看笔记、笔记本、分区、设置项数量明细
-- **恢复前安全备份** — 恢复前自动创建当前数据快照，防误操作
-- **备份加密** — 可选密码加密备份文件
+- **本地备份** — 一键备份与恢复，保留最近 10 个历史版本
+- **恢复前安全备份** — 每次恢复前自动创建当前数据快照，最多保留 5 份
+- **自动备份** — 可设置每天 / 每 3 天 / 每周 / 每月自动备份
+- **备份加密** — 备份文件使用隐私密码加密；导出备份前必须先设置隐私密码
+- **导出 / 导入备份文件** — 导出后可存到手机或云盘，换设备再导入恢复
+- **导入 Markdown** — 从 Obsidian、思源或普通 .md 文件迁移：先预览，确认后再导入，不覆盖已有笔记
+- **导出为目录** — 每篇笔记导出为一个 .md 文件，文件夹层级对应笔记本，可用任意编辑器继续编辑
+- **备份更稳** — 快照在同一事务内读取、文件原子写入（写临时文件再改名），写入中断或并发编辑不会留下损坏的备份
 
 #### 隐私与安全
 - **无广告** — 不含任何广告 SDK
 - **无追踪** — 不包含统计分析 SDK，不采集用户行为
 - **本地优先** — 所有数据存储在设备本地，离线完全可用
-- **权限最小化** — 仅 4 项权限，拒绝后不影响核心功能
-- **隐私锁** — 4-6 位 PIN 码应用锁 + 私密笔记独立入口
+- **权限最小化** — 仅 5 项权限，拒绝后不影响核心功能
+- **隐私锁** — 4-6 位 PIN 码应用锁 + 单篇锁定 + 私密笔记独立入口
 - **合规中心** — 内置隐私政策与用户协议，首次启动前需明确同意
 
 #### 个性化
-- **明暗模式** — 跟随系统 / 浅色 / 深色（暖纸暗色调校）
-- **动态取色** — Android 12+ 经典风格支持壁纸取色
-- **字体选择** — 系统字体 / 衬线 / 等宽
-- **文字大小** — 紧凑 / 标准 / 较大
+- **深色模式** — 跟随系统，暖纸暗色调校
 - **多语言** — 中文、英文、法文
 
 #### 其他
-- **桌面小组件** — 快速新建便签，无需打开应用
+- **桌面小组件** — 快速记录小组件 + 最近笔记小组件
+- **长按快捷方式** — 新建文字 / 手写 / 图片 / 语音笔记
+- **系统分享接收** — 在其他 App 里分享文字，直接存成微简笔记
+- **快速操作** — 搜索页内置命令：新建笔记、今日笔记、关系图、标签、收藏、私密笔记、回收站等
 - **版本更新提示** — 启动时最多每 24 小时查一次官网；有新版可在应用内直接下载，**校验 SHA-256 后**交由系统安装器安装（App 自身不执行下载的代码）
 - **本地提醒** — 到点通知，精确闹钟
 - **语音备忘** — 在笔记内录音并保存
-- **多格式导出** — Markdown 导出与分享
 
 ### 权限说明 | Permissions
 
-应用**自身声明 4 项权限**：
+应用**自身声明 5 项权限**：
 
 | 权限 | 用途 | 是否必须 |
 |------|------|----------|
-| `INTERNET` | WebDAV 备份 | 否（仅备份时使用） |
+| `INTERNET` | 检查更新、下载新版本 APK | 否（仅在检查 / 下载更新时使用） |
 | `POST_NOTIFICATIONS` | 提醒通知 | 否 |
 | `SCHEDULE_EXACT_ALARM` | 精确闹钟提醒 | 否 |
 | `RECORD_AUDIO` | 语音备忘录音 | 否（仅录音时使用） |
@@ -125,64 +142,73 @@ No paid tier, no activation code, no account registration. Every feature is unlo
 
 ### Core Features
 
-#### Notebook · Section · Page
+#### Notes
 - **Three-level structure** — notebooks, sections, and pages
-- **Shelf view** — cross-notebook overview with note counts and last-updated times
-- **Today flow** — today's notes grouped by time for a quick recap
-- **Global search** — search titles and bodies across all notebooks
-- **Favorites / Archive** — keep what you use, archive what you don't
+- **Segments** — All / Notebooks / Tags / Favorites / Private / Review / Trash in one place
+- **Side drawer** — swipe right from the left edge of the home screen (or tap the button at the bottom-left) to open the space drawer
+- **Global search** — search titles and bodies across all notebooks, with `#tag` and `^block` filters
+- **Tags** — tag notes with `#tags` and browse by tag
+- **Backlinks & graph** — link notes with `[[`, see the graph, and find unlinked mentions
+- **Note cover** — set a cover image for a note
 - **Version history** — roll back to a previous saved version
+- **Review** — today / last 7 days / last 30 days stats: word count, streak, reading time
+- **Trash** — deleted notes go to the trash and can be restored; expired items are cleaned up automatically
 
 #### Editor
-- **Rich text toolbar** — bold, italic, underline, strikethrough, headings, checklists, lists, quotes, code blocks, dividers
+- **Rich text toolbar** — bold, italic, underline, strikethrough, headings, checklists, lists, quotes, code blocks, dividers, links, tables, images
 - **WYSIWYG preview** — markers render live while typing; the caret never drifts
+- **Stackable formats** — any combination of formats can be layered on the same text, each toggled independently; with no selection the button applies to the whole note
 - **Transactional saves** — writes only when content actually changed (400ms debounce, flushed on backgrounding)
 - **Undo / redo** — 100-step history, a new edit clears the redo stack
 - **IME-safe input** — composition input never drops characters
+- **Share & export** — image / PDF (auto-paginated) / Markdown / plain text, or export as a .md file
 
 #### Handwriting · Attachments · Templates
 - **Handwriting canvas** — freehand strokes with color and width control, saveable as a note
 - **Attachments** — images and arbitrary files, attached to the note
-- **Sticky-note templates** — built-in templates applied on creation
-- **Magazine-style layout** — paper grain, serif headings, restrained corners and icons
+- **Templates** — built-in templates applied on creation
+- **Paper-feel design** — paper grain, serif headings, restrained corners and icons
 
 #### Backup & Restore
-- **Local backup** — one-click export/import, keeps the last 10 history versions
-- **WebDAV cloud backup** — auto/manual backup to your own WebDAV server, credentials stored locally only
-- **Pre-restore preview** — review counts before restoring
-- **Pre-restore safety backup** — auto-snapshot current data before any restore
-- **Backup encryption** — optional password-protected backups
+- **Local backup** — one-click backup and restore, keeps the last 10 history versions
+- **Pre-restore safety backup** — auto-snapshot current data before any restore, keeps the last 5
+- **Auto backup** — schedule automatic backups daily / every 3 days / weekly / monthly
+- **Backup encryption** — backups are encrypted with your privacy password; a privacy password is required before exporting a backup file
+- **Export / import backup file** — export to phone or cloud storage and import again on a new device
+- **Import Markdown** — migrate from Obsidian, Siyuan or plain .md files: preview first, then import, existing notes are never overwritten
+- **Export as directory** — one .md file per note, folders mirror notebooks, editable in any editor
+- **Reliability** — snapshots are read in a single transaction and files are written atomically (temp file + rename), so interrupted writes or concurrent edits never leave a broken backup
 
 #### Privacy & Security
 - **No ads** — zero ad SDKs
 - **No tracking** — no analytics SDKs, no behavioral data collection
 - **Local-first** — all data on-device, fully usable offline
-- **Minimal permissions** — only 4 permissions; core features work without granting any
-- **Privacy lock** — 4-6 digit PIN app lock with a dedicated private-notes area
+- **Minimal permissions** — only 5 permissions; core features work without granting any
+- **Privacy lock** — 4-6 digit PIN app lock, per-note lock, and a dedicated private-notes area
 - **Compliance center** — built-in privacy policy and user agreement, explicit consent before first launch
 
 #### Personalization
-- **Dark mode** — follow system / light / dark (warm paper dark palette)
-- **Dynamic color** — Android 12+ wallpaper-based coloring (Classic style)
-- **Font choice** — system / serif / monospace
-- **Text size** — compact / standard / large
+- **Dark mode** — follows the system, warm paper dark palette
 - **Multi-language** — Chinese, English, French
 
 #### Also
-- **Home screen widget** — quick note creation without opening the app
+- **Home screen widgets** — quick capture widget + recent notes widget
+- **Long-press shortcuts** — new text / handwriting / image / voice note
+- **Share target** — share text from any app straight into Weijian
+- **Quick actions** — search page commands: new note, today's note, graph, tags, favorites, private notes, trash, and more
 - **Update prompts** — checks the official site at most once every 24 hours; a new version can be downloaded in-app, **verified by SHA-256**, and handed to the system installer (the app never executes downloaded code)
 - **Local reminders** — exact-alarm notifications
 - **Voice memos** — record audio inside a note
-- **Markdown export** — export and share notes
 
 ### Permissions
 
 | Permission | Purpose | Required |
 |------|------|----------|
-| `INTERNET` | WebDAV backup | No (only when backing up) |
+| `INTERNET` | Update check and APK download | No (only when checking or downloading an update) |
 | `POST_NOTIFICATIONS` | Reminder notifications | No |
 | `SCHEDULE_EXACT_ALARM` | Exact alarm reminders | No |
 | `RECORD_AUDIO` | Voice memo recording | No (only when recording) |
+| `REQUEST_INSTALL_PACKAGES` | Hand-off to the system installer for in-app updates | No (only when tapping "Update now") |
 
 > **No storage, location, camera, or app-list permissions.** All file access goes through the system file picker (SAF).
 
@@ -198,15 +224,15 @@ Download the latest APK from the [Releases page](https://github.com/tourisain/we
 
 **Q: 微简是开源的吗？| Is Weijian open source?**
 
-源码公开，采用 PolyForm Noncommercial 1.0.0 许可证：可以学习、修改、再分发（包括二次修改），但不能用于商业用途；商用需获得作者授权。APK 安装包在 Releases 页面免费下载。
+源码公开，采用 PolyForm Noncommercial 1.0.0 标准许可证（SPDX: `PolyForm-Noncommercial-1.0.0`）：可以学习、修改、再分发（包括二次修改），但不能用于商业用途；商用需获得作者授权。APK 安装包在 Releases 页面免费下载。
 
-The source is public under the PolyForm Noncommercial 1.0.0 license: you may study, modify, and redistribute it (including derivative works), but not for commercial purposes — commercial use requires the author's permission. APK packages are freely available on the Releases page.
+The source is public under the PolyForm Noncommercial 1.0.0 standard license (SPDX: `PolyForm-Noncommercial-1.0.0`): you may study, modify, and redistribute it (including derivative works), but not for commercial purposes — commercial use requires the author's permission. APK packages are freely available on the Releases page.
 
 **Q: 数据存储在哪里？| Where is my data stored?**
 
-所有数据存储在你的设备本地。WebDAV 备份使用你自己的服务器，数据不经任何第三方。
+所有数据存储在你的设备本地，不经过任何服务器；备份文件也只保存到你选择的位置。
 
-All data is stored locally on your device. WebDAV backup uses your own server — no third-party involved.
+All data is stored locally on your device with no server involved; backup files only go where you choose to save them.
 
 **Q: 微简收费吗？| Is Weijian paid?**
 
@@ -216,9 +242,9 @@ No. Weijian is free forever: there is no paid tier, no activation code, and no a
 
 **Q: 需要联网才能用吗？| Does it work offline?**
 
-完全离线可用。联网只在你主动配置 WebDAV 备份时才需要。
+完全离线可用。联网只用于检查与下载新版本，且在你同意隐私政策之后才会发生。
 
-Fully usable offline. Network access is only needed when you explicitly configure WebDAV backup.
+Fully usable offline. Network access is only used for update checks and downloads, and only after you agree to the privacy policy.
 
 **Q: 微简会联网检查更新吗？| Does Weijian check for updates over the network?**
 
@@ -236,7 +262,7 @@ Chinese, English, and French are fully localized.
 
 ## 路线图 | Roadmap
 
-- [ ] 应用图标适配（自适应图标 + monochrome）
+- [x] 应用图标适配（自适应图标 + monochrome）
 - [ ] 更多桌面小组件样式
 - [ ] 笔记全文搜索增强
 - [ ] 更多语言支持
@@ -253,7 +279,7 @@ Chinese, English, and French are fully localized.
 | Room | 2.6.1 | Local database |
 | WorkManager | 2.9.0 | Background tasks (auto backup) |
 | Coil | 2.5.0 | Image loading |
-| OkHttp | 4.12.0 | HTTP client (WebDAV) |
+| OkHttp | 4.12.0 | HTTP client (update check) |
 | Gson | 2.10.1 | JSON serialization |
 | kotlinx-serialization | 1.6.3 | Backup data serialization |
 | DataStore | 1.0.0 | Preferences storage |
@@ -282,9 +308,9 @@ See [RELEASE_NOTES.md](RELEASE_NOTES.md) for detailed changelog.
 
 ## 许可证 | License
 
-本项目采用 [PolyForm Noncommercial 1.0.0](LICENSE) 许可证：可以学习、修改、再分发（包括二次修改），但不得用于商业用途；商用需获得作者授权（联系：tourisain@163.com）。
+本项目采用 [PolyForm Noncommercial 1.0.0](LICENSE) 标准许可证（SPDX: `PolyForm-Noncommercial-1.0.0`）：可以学习、修改、再分发（包括二次修改），但不得用于商业用途；商用需获得作者授权（联系：tourisain@163.com）。
 
-Licensed under the [PolyForm Noncommercial 1.0.0](LICENSE): you may study, modify, and redistribute this software (including derivative works), but not for commercial purposes. Commercial use requires the author's permission (contact: tourisain@163.com).
+Licensed under the [PolyForm Noncommercial 1.0.0](LICENSE) standard license (SPDX: `PolyForm-Noncommercial-1.0.0`): you may study, modify, and redistribute this software (including derivative works), but not for commercial purposes. Commercial use requires the author's permission (contact: tourisain@163.com).
 
 版权所有 © 2024-2026 Tourisain.
 
