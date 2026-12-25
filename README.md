@@ -7,7 +7,7 @@
 [![Version](https://img.shields.io/badge/version-2.0.613-blue.svg)](https://github.com/tourisain/weijian/releases)
 [![Platform](https://img.shields.io/badge/platform-Android_8.0+-green.svg)](https://github.com/tourisain/weijian/releases)
 [![Language](https://img.shields.io/badge/language-Kotlin-purple.svg)](https://kotlinlang.org)
-[![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-CC--BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
 [![Downloads](https://img.shields.io/github/downloads/tourisain/weijian/total.svg)](https://github.com/tourisain/weijian/releases)
 
 **笔记 + 生活记录二合一 | 无广告 · 无追踪 · 永久免费 · 数据本地优先**
@@ -48,7 +48,7 @@ No paid tier, no activation code, no account registration. Every feature is unlo
 | 数据本地存储 | ✅ | 部分云端 |
 | Markdown 导入 / 导出 | ✅ | 部分 |
 | 离线可用 | ✅ | 需登录 |
-| 源码开放 | 源码公开，可学习、修改、再分发，禁止商用 | 部分开源 |
+| 源码开放 | 源码公开，署名后可学习、修改、再分发，禁止商用 | 部分开源 |
 
 ---
 
@@ -224,9 +224,9 @@ Download the latest APK from the [Releases page](https://github.com/tourisain/we
 
 **Q: 微简是开源的吗？| Is Weijian open source?**
 
-源码公开，采用 PolyForm Noncommercial 1.0.0 标准许可证（SPDX: `PolyForm-Noncommercial-1.0.0`）：可以学习、修改、再分发（包括二次修改），但不能用于商业用途；商用需获得作者授权。APK 安装包在 Releases 页面免费下载。
+源码公开，采用 CC BY-NC-SA 4.0（署名—非商业性使用—相同方式共享 4.0，SPDX: `CC-BY-NC-SA-4.0`）许可证：可以学习、修改、再分发（包括二次修改），但需注明作者、不能用于商业用途，衍生作品同样采用本许可证；商用需获得作者授权。APK 安装包在 Releases 页面免费下载。
 
-The source is public under the PolyForm Noncommercial 1.0.0 standard license (SPDX: `PolyForm-Noncommercial-1.0.0`): you may study, modify, and redistribute it (including derivative works), but not for commercial purposes — commercial use requires the author's permission. APK packages are freely available on the Releases page.
+The source is public under the CC BY-NC-SA 4.0 license (Attribution–NonCommercial–ShareAlike 4.0, SPDX: `CC-BY-NC-SA-4.0`): you may study, modify, and redistribute it (including derivative works) with attribution, for non-commercial purposes only, and derivative works must be shared under the same license — commercial use requires the author's permission. APK packages are freely available on the Releases page.
 
 **Q: 数据存储在哪里？| Where is my data stored?**
 
@@ -308,9 +308,9 @@ See [RELEASE_NOTES.md](RELEASE_NOTES.md) for detailed changelog.
 
 ## 许可证 | License
 
-本项目采用 [PolyForm Noncommercial 1.0.0](LICENSE) 标准许可证（SPDX: `PolyForm-Noncommercial-1.0.0`）：可以学习、修改、再分发（包括二次修改），但不得用于商业用途；商用需获得作者授权（联系：tourisain@163.com）。
+本项目采用 [CC BY-NC-SA 4.0](LICENSE) 许可证（署名—非商业性使用—相同方式共享 4.0，SPDX: `CC-BY-NC-SA-4.0`）：可以学习、修改、再分发（包括二次修改），但需注明作者、不得用于商业用途，衍生作品同样采用本许可证；商用需获得作者授权（联系：tourisain@163.com）。
 
-Licensed under the [PolyForm Noncommercial 1.0.0](LICENSE) standard license (SPDX: `PolyForm-Noncommercial-1.0.0`): you may study, modify, and redistribute this software (including derivative works), but not for commercial purposes. Commercial use requires the author's permission (contact: tourisain@163.com).
+Licensed under [CC BY-NC-SA 4.0](LICENSE) (Attribution–NonCommercial–ShareAlike 4.0, SPDX: `CC-BY-NC-SA-4.0`): you may study, modify, and redistribute this software (including derivative works) with attribution, for non-commercial purposes only, and derivative works must be shared under the same license. Commercial use requires the author's permission (contact: tourisain@163.com).
 
 版权所有 © 2024-2026 Tourisain.
 
