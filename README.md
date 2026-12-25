@@ -4,16 +4,15 @@
 
 ### 极简生活记录 | Minimalist Life Log
 
-[![Version](https://img.shields.io/badge/version-2.0.162-blue.svg)](https://github.com/tourisain/weijian/releases)
+[![Version](https://img.shields.io/badge/version-2.0.550-blue.svg)](https://github.com/tourisain/weijian/releases)
 [![Platform](https://img.shields.io/badge/platform-Android_8.0+-green.svg)](https://github.com/tourisain/weijian/releases)
 [![Language](https://img.shields.io/badge/language-Kotlin-purple.svg)](https://kotlinlang.org)
 [![License](https://img.shields.io/badge/license-Proprietary-orange.svg)](LICENSE)
 [![Downloads](https://img.shields.io/github/downloads/tourisain/weijian/total.svg)](https://github.com/tourisain/weijian/releases)
-[![Last Update](https://img.shields.io/badge/updated-2026--06--29-brightgreen.svg)](https://github.com/tourisain/weijian/releases)
 
-**笔记 + 记账二合一 | 无广告 · 无追踪 · 仅 3 项权限 · 数据本地优先**
+**笔记 + 生活记录二合一 | 无广告 · 无追踪 · 永久免费 · 数据本地优先**
 
-**Note-taking + Accounting in one | No ads · No tracking · Only 3 permissions · Local-first**
+**Note-taking + life log in one | No ads · No tracking · Free forever · Local-first**
 
 </div>
 
@@ -23,33 +22,24 @@
 
 <!-- 截图占位：请添加 4 张界面截图 -->
 <!-- ![截图1](screenshots/01.png) ![截图2](screenshots/02.png) -->
-<!-- ![截图3](screenshots/03.png) ![截图4](screenshots/04.png) -->
 
-### 仅 3 项权限 | Only 3 Permissions
+### 永久免费 | Free Forever
 
-| 权限 | 用途 | 是否必须 |
-|------|------|----------|
-| `INTERNET` | WebDAV 备份、版本检查 | 否（仅备份时使用） |
-| `POST_NOTIFICATIONS` | 提醒通知 | 否 |
-| `SCHEDULE_EXACT_ALARM` | 精确闹钟提醒 | 否 |
+**所有功能全部免费，无付费档位、无激活码、不需要注册账号。**
 
-> **无存储权限、无位置权限、无相机权限、无读取应用列表权限。** 文件访问全部通过系统 SAF 选择器实现，你完全掌控自己的文件。
+No paid tier, no activation code, no account registration. Every feature is unlocked locally.
 
-> **No storage, location, camera, or app-list permissions.** All file access goes through the system file picker (SAF). You stay in control.
-
-### 与同类应用对比 | Comparison
-
-| 特性 | 微简 Weijian | 主流笔记应用 | 主流记账应用 |
-|------|:---:|:---:|:---:|
-| 笔记 + 记账二合一 | ✅ | ❌ | ❌ |
-| 无广告 SDK | ✅ | 多数有 | 多数有 |
-| 无统计追踪 SDK | ✅ | 多数有 | 多数有 |
-| 权限数量 | **3** | 10-20+ | 10-20+ |
-| 数据本地存储 | ✅ | 部分云端 | 多数云端 |
-| WebDAV 自主云备份 | ✅ | 少数 | 少数 |
-| 会员定价 | **¥35 永久** | 月付/年付 | 月付/年付 |
-| 离线会员验证 | ✅ | 需登录 | 需登录 |
-| 开源 | 代码闭源，文档开放 | 部分开源 | 多数闭源 |
+| 特性 | 微简 Weijian | 主流笔记应用 |
+|------|:---:|:---:|
+| 笔记 + 生活记录二合一 | ✅ | ❌ |
+| 永久免费 | ✅ | 多数有订阅 |
+| 无广告 SDK | ✅ | 多数有 |
+| 无统计追踪 SDK | ✅ | 多数有 |
+| 应用自身声明权限 | **4 项** | 10-20+ |
+| 数据本地存储 | ✅ | 部分云端 |
+| WebDAV 自主云备份 | ✅ | 少数 |
+| 离线可用 | ✅ | 需登录 |
+| 开源 | 代码闭源，文档开放 | 部分开源 |
 
 ---
 
@@ -57,63 +47,71 @@
 
 ### 核心功能
 
-#### 笔记
-- **富文本编辑器** — 标题（H1-H6 六级循环切换）、粗体、斜体、删除线、代码块、引用、无序列表、有序列表、待办清单、分隔线
-- **插入功能** — 图片（自动生成 Markdown 引用并添加附件）、链接（选中文本自动作为显示文字）、表格（三列模板）、附件
-- **编辑操作** — 撤销/重做、字体大小调节（14-28sp）、事务化提交（仅内容变化时才保存）
-- **笔记管理** — 分类文件夹、标签、置顶、归档、版本历史（误改可恢复）
-- **智能筛选** — 按置顶、已锁定、有附件、待办状态筛选
-- **单篇锁定** — 基于隐私锁的细粒度内容保护
-- **导出** — 支持 Markdown 和 HTML 格式导出
-- **外部打开** — 支持从文件管理器直接打开 `.md` 文件
-- **桌面小组件** — 快速新建便签，无需打开应用
+#### 笔记本 · 分区 · 页面
+- **三层结构** — 笔记本 → 分区 → 页面，笔记归位清晰
+- **书架视图** — 跨笔记本总览，笔记数与最近更新时间一屏可见
+- **今日流** — 今日笔记按时间聚合，快速回顾
+- **全局搜索** — 跨笔记本检索标题与正文
+- **收藏 / 归档** — 常用内容置顶收藏，历史内容归档
+- **版本历史** — 误改可回滚到保存前的版本
 
-#### 记账
-- **收支记录** — 快速记录收入和支出，支持多币种
-- **智能整理** — 从备注自动识别金额、分类和收支类型
-- **分类管理** — 自定义收支分类
-- **分类统计** — 按分类查看收支分布
-- **趋势分析** — 近 7 天收支概览、每日收支、7 天结余
-- **凭证图片** — 为记账条目附加凭证图片
-- **回收站** — 误删可恢复
-- **桌面小组件** — 一键记一笔
+#### 编辑器
+- **富文本工具栏** — 粗体 / 斜体 / 下划线 / 删除线 / 标题 / 待办 / 有序无序列表 / 引用 / 代码块 / 分割线
+- **所见即所得预览** — 编辑时实时渲染标记，光标永不偏移
+- **事务化保存** — 仅内容真正变化时才落库，400ms 防抖 + 切后台立即冲刷
+- **撤销 / 重做** — 100 步历史栈，分支操作自动清空重做
+- **智能粘贴与输入法保护** — 组合输入期间不丢字
+
+#### 手写 · 附件 · 模板
+- **手写板** — 自由笔迹、颜色 / 粗细调节、撤销重做，可直接存为笔记
+- **附件** — 图片与任意文件，统一挂到笔记上
+- **便签模板** — 内置多种模板，新建即套用
+- **杂志式排版** — 纸感底纹、衬线标题、克制的圆角与图标
 
 #### 备份与恢复
-- **本地备份** — 一键导出/导入，保留最近 10 个历史版本
-- **WebDAV 云备份** — 自动/手动备份到你自己的 WebDAV 服务器，配置仅存本机
-- **恢复前预览** — 恢复前可查看笔记、记账、分类、设置数量明细
+- **本地备份** — 一键导出 / 导入，保留最近 10 个历史版本
+- **WebDAV 云备份** — 自动 / 手动备份到你自己的 WebDAV 服务器，配置仅存本机
+- **恢复前预览** — 恢复前查看笔记、笔记本、分区、设置项数量明细
 - **恢复前安全备份** — 恢复前自动创建当前数据快照，防误操作
 - **备份加密** — 可选密码加密备份文件
-- **备份健康提示** — 区分未备份、本地可用、WebDAV 可用三种状态
 
 #### 隐私与安全
 - **无广告** — 不含任何广告 SDK
 - **无追踪** — 不包含统计分析 SDK，不采集用户行为
-- **本地优先** — 所有数据存储在设备本地，会员状态离线可用
-- **权限最小化** — 仅 3 项权限，拒绝后不影响核心功能
-- **隐私锁** — 4-6 位 PIN 码应用锁
-- **安全检测** — 内置 Xposed/Frida/Hook 注入检测、内存监视、可调试构建检测
+- **本地优先** — 所有数据存储在设备本地，离线完全可用
+- **权限最小化** — 仅 4 项权限，拒绝后不影响核心功能
+- **隐私锁** — 4-6 位 PIN 码应用锁 + 私密笔记独立入口
+- **合规中心** — 内置隐私政策与用户协议，首次启动前需明确同意
 
 #### 个性化
-- **5 种主题风格** — 经典、Apple、纸张、青植、石墨
-- **明暗模式** — 跟随系统 / 浅色 / 深色
+- **明暗模式** — 跟随系统 / 浅色 / 深色（暖纸暗色调校）
 - **动态取色** — Android 12+ 经典风格支持壁纸取色
 - **字体选择** — 系统字体 / 衬线 / 等宽
 - **文字大小** — 紧凑 / 标准 / 较大
 - **多语言** — 中文、英文、法文
 
-### 会员说明
+#### 其他
+- **桌面小组件** — 快速新建便签，无需打开应用
+- **版本更新提示** — 启动时最多每 24 小时查一次官网；有新版可在应用内直接下载，**校验 SHA-256 后**交由系统安装器安装（App 自身不执行下载的代码）
+- **本地提醒** — 到点通知，精确闹钟
+- **语音备忘** — 在笔记内录音并保存
+- **多格式导出** — Markdown 导出与分享
 
-微简提供免费基础功能和会员高级功能。**会员 ¥35 永久买断**，无订阅、无续费。会员状态存储在本地设备，离线可用，无需登录账号。
+### 权限说明 | Permissions
 
-| 功能 | 免费版 | 会员版（¥35 永久） |
-|------|--------|--------|
-| 笔记数量 | 3 篇 | 无限制 |
-| 记账条目 | 3 条 | 无限制 |
-| 备份与同步 | 基础导出 | 本地 + WebDAV 自动备份 |
-| 统计图表 | 基础概览 | 完整趋势分析 |
-| 个性化样式 | 基础主题 | 全部 5 种主题与高级设置 |
-| 自定义分类 | 基础分类 | 无限制自定义 |
+应用**自身声明 4 项权限**：
+
+| 权限 | 用途 | 是否必须 |
+|------|------|----------|
+| `INTERNET` | WebDAV 备份 | 否（仅备份时使用） |
+| `POST_NOTIFICATIONS` | 提醒通知 | 否 |
+| `SCHEDULE_EXACT_ALARM` | 精确闹钟提醒 | 否 |
+| `RECORD_AUDIO` | 语音备忘录音 | 否（仅录音时使用） |
+| `REQUEST_INSTALL_PACKAGES` | 应用内更新时调起系统安装器 | 否（不点「立即更新」就不会触发） |
+
+> **无存储权限、无位置权限、无相机权限、无读取应用列表权限。** 文件访问全部通过系统 SAF 选择器实现，你完全掌控自己的文件。
+>
+> 合并后的清单里另有 `USE_BIOMETRIC` / `USE_FINGERPRINT`（生物识别解锁）、`WAKE_LOCK` / `RECEIVE_BOOT_COMPLETED` / `FOREGROUND_SERVICE`（后台任务与提醒）、`ACCESS_NETWORK_STATE`（网络状态判断），这些由依赖库（Biometric、WorkManager、OkHttp）自动合入，**不采集任何用户数据**，其中生物识别与后台唤醒类权限在系统权限列表里通常显示为普通权限、不会弹窗。
 
 ### 下载安装
 
@@ -127,63 +125,66 @@
 
 ### Core Features
 
-#### Notes
-- **Rich Text Editor** — Headings (H1-H6 cycling), bold, italic, strikethrough, code blocks, quotes, unordered/ordered lists, checklists, dividers
-- **Insert Actions** — Image (auto Markdown reference + attachment), link (uses selected text as display), table (3-column template), attachments
-- **Editing** — Undo/redo, font size (14-28sp), transactional commits (saves only when content changes)
-- **Note Management** — Folders, tags, pin, archive, version history (restore accidental edits)
-- **Smart Filters** — Filter by pinned, locked, has-attachment, or todo status
-- **Per-note Lock** — Granular content protection via privacy lock
-- **Export** — Markdown and HTML formats
-- **External Open** — Open `.md` files directly from file managers
-- **Home Screen Widget** — Quick note creation without opening the app
+#### Notebook · Section · Page
+- **Three-level structure** — notebooks, sections, and pages
+- **Shelf view** — cross-notebook overview with note counts and last-updated times
+- **Today flow** — today's notes grouped by time for a quick recap
+- **Global search** — search titles and bodies across all notebooks
+- **Favorites / Archive** — keep what you use, archive what you don't
+- **Version history** — roll back to a previous saved version
 
-#### Accounting
-- **Income & Expense Tracking** — Fast entry with multi-currency support
-- **Smart Parsing** — Auto-detect amount, category, and type from notes
-- **Category Management** — Custom income/expense categories
-- **Category Statistics** — View income/expense distribution by category
-- **Trend Analysis** — 7-day overview, daily breakdown, 7-day balance
-- **Receipt Images** — Attach receipt photos to entries
-- **Recycle Bin** — Recover accidentally deleted entries
-- **Home Screen Widget** — One-tap expense recording
+#### Editor
+- **Rich text toolbar** — bold, italic, underline, strikethrough, headings, checklists, lists, quotes, code blocks, dividers
+- **WYSIWYG preview** — markers render live while typing; the caret never drifts
+- **Transactional saves** — writes only when content actually changed (400ms debounce, flushed on backgrounding)
+- **Undo / redo** — 100-step history, a new edit clears the redo stack
+- **IME-safe input** — composition input never drops characters
+
+#### Handwriting · Attachments · Templates
+- **Handwriting canvas** — freehand strokes with color and width control, saveable as a note
+- **Attachments** — images and arbitrary files, attached to the note
+- **Sticky-note templates** — built-in templates applied on creation
+- **Magazine-style layout** — paper grain, serif headings, restrained corners and icons
 
 #### Backup & Restore
-- **Local Backup** — One-click export/import, keeps last 10 history versions
-- **WebDAV Cloud Backup** — Auto/manual backup to your own WebDAV server, credentials stored locally only
-- **Pre-restore Preview** — View notes, accounting, categories, and settings count before restoring
-- **Pre-restore Safety Backup** — Auto-snapshot current data before any restore
-- **Backup Encryption** — Optional password-protected backups
-- **Backup Health** — Visual status: no backup, local ready, or WebDAV ready
+- **Local backup** — one-click export/import, keeps the last 10 history versions
+- **WebDAV cloud backup** — auto/manual backup to your own WebDAV server, credentials stored locally only
+- **Pre-restore preview** — review counts before restoring
+- **Pre-restore safety backup** — auto-snapshot current data before any restore
+- **Backup encryption** — optional password-protected backups
 
 #### Privacy & Security
-- **No Ads** — Zero ad SDKs
-- **No Tracking** — No analytics SDKs, no behavioral data collection
-- **Local-First** — All data on-device, membership works offline
-- **Minimal Permissions** — Only 3 permissions, core features work without any granted
-- **Privacy Lock** — 4-6 digit PIN app lock
-- **Security Detection** — Built-in Xposed/Frida/Hook injection detection, memory monitoring, debuggable build checks
+- **No ads** — zero ad SDKs
+- **No tracking** — no analytics SDKs, no behavioral data collection
+- **Local-first** — all data on-device, fully usable offline
+- **Minimal permissions** — only 4 permissions; core features work without granting any
+- **Privacy lock** — 4-6 digit PIN app lock with a dedicated private-notes area
+- **Compliance center** — built-in privacy policy and user agreement, explicit consent before first launch
 
 #### Personalization
-- **5 Theme Styles** — Classic, Apple, Paper, Sage, Graphite
-- **Dark Mode** — Follow system / Light / Dark
-- **Dynamic Color** — Android 12+ wallpaper-based coloring (Classic style)
-- **Font Choice** — System / Serif / Monospace
-- **Text Size** — Compact / Standard / Large
-- **Multi-Language** — Chinese, English, French
+- **Dark mode** — follow system / light / dark (warm paper dark palette)
+- **Dynamic color** — Android 12+ wallpaper-based coloring (Classic style)
+- **Font choice** — system / serif / monospace
+- **Text size** — compact / standard / large
+- **Multi-language** — Chinese, English, French
 
-### Membership
+#### Also
+- **Home screen widget** — quick note creation without opening the app
+- **Update prompts** — checks the official site at most once every 24 hours; a new version can be downloaded in-app, **verified by SHA-256**, and handed to the system installer (the app never executes downloaded code)
+- **Local reminders** — exact-alarm notifications
+- **Voice memos** — record audio inside a note
+- **Markdown export** — export and share notes
 
-Weijian offers free basic features and premium membership. **¥35 one-time purchase, lifetime access** — no subscriptions, no renewals. Membership is stored locally and works offline — no account login required.
+### Permissions
 
-| Feature | Free | Premium (¥35 lifetime) |
-|---------|------|---------|
-| Notes | 3 | Unlimited |
-| Accounting entries | 3 | Unlimited |
-| Backup & Sync | Basic export | Local + WebDAV auto backup |
-| Charts | Basic overview | Full trend analysis |
-| Customization | Basic themes | All 5 themes & advanced settings |
-| Custom categories | Basic | Unlimited custom categories |
+| Permission | Purpose | Required |
+|------|------|----------|
+| `INTERNET` | WebDAV backup | No (only when backing up) |
+| `POST_NOTIFICATIONS` | Reminder notifications | No |
+| `SCHEDULE_EXACT_ALARM` | Exact alarm reminders | No |
+| `RECORD_AUDIO` | Voice memo recording | No (only when recording) |
+
+> **No storage, location, camera, or app-list permissions.** All file access goes through the system file picker (SAF).
 
 ### Download & Install
 
@@ -207,17 +208,23 @@ The source code is closed, but documentation (README, changelog) is public on Gi
 
 All data is stored locally on your device. WebDAV backup uses your own server — no third-party involved.
 
-**Q: 会员需要联网验证吗？| Does membership require online verification?**
+**Q: 微简收费吗？| Is Weijian paid?**
 
-不需要。会员激活码在本地生成和验证，离线永久可用。激活时需要提供用户名和邮箱生成设备码。
+不收费。微简永久免费，没有付费档位、没有激活码、不需要注册账号，所有功能在本地直接可用。
 
-No. Membership activation codes are generated and verified locally. Only a username and email are needed to generate a device code during activation.
+No. Weijian is free forever: there is no paid tier, no activation code, and no account registration. Every feature is unlocked locally.
 
-**Q: 免费版有什么限制？| What are the free version limits?**
+**Q: 需要联网才能用吗？| Does it work offline?**
 
-免费版可创建 3 篇笔记和 3 条记账记录，使用基础备份和基础图表。核心编辑功能全部免费。
+完全离线可用。联网只在你主动配置 WebDAV 备份时才需要。
 
-The free version allows 3 notes and 3 accounting entries, with basic backup and basic charts. All core editing features are free.
+Fully usable offline. Network access is only needed when you explicitly configure WebDAV backup.
+
+**Q: 微简会联网检查更新吗？| Does Weijian check for updates over the network?**
+
+会，但很克制：只有在你同意隐私政策之后才会联网，启动时最多每 24 小时查一次官网的版本配置文件，只读取版本号、更新说明和更新包的 SHA-256 校验值。发现新版本时，你可以点「立即更新」在应用内下载——App 会先校验 SHA-256，校验通过后交给**系统安装器**，由你确认安装；App 自身不执行任何下载下来的代码。也可以在「设置 → 检查更新」手动检查。
+
+It does, but very conservatively: only after you agree to the privacy policy, at most once every 24 hours on launch, and it only reads the version number, release notes, and the update package's SHA-256 checksum. When a new version is found you can tap "Update now" to download it in-app — the app verifies the SHA-256 first, then hands the package to the **system installer** for your confirmation; the app itself never executes downloaded code. You can also trigger it manually from Settings → Check for Update.
 
 **Q: 支持哪些语言？| What languages are supported?**
 
@@ -231,8 +238,6 @@ Chinese, English, and French are fully localized.
 
 - [ ] 应用图标适配（自适应图标 + monochrome）
 - [ ] 更多桌面小组件样式
-- [ ] Markdown 实时预览模式
-- [ ] 记账月度/年度报表
 - [ ] 笔记全文搜索增强
 - [ ] 更多语言支持
 
@@ -251,7 +256,6 @@ Chinese, English, and French are fully localized.
 | OkHttp | 4.12.0 | HTTP client (WebDAV) |
 | Gson | 2.10.1 | JSON serialization |
 | kotlinx-serialization | 1.6.3 | Backup data serialization |
-| Security Crypto | 1.1.0-alpha06 | Membership ticket encryption |
 | DataStore | 1.0.0 | Preferences storage |
 | Navigation Compose | 2.7.7 | Screen navigation |
 | Google Fonts | — | Typography |
@@ -271,7 +275,7 @@ See [RELEASE_NOTES.md](RELEASE_NOTES.md) for detailed changelog.
 ## 反馈 | Feedback
 
 - **邮箱 | Email**: tourisain@163.com / grllq458@gmail.com
-- **官网 | Websites**: [tourisain.cn](https://tourisain.cn) · [aureate.vip](https://aureate.vip) · [axutongxue.com.cn](https://axutongxue.com.cn)
+- **官网 | Websites**: [tourisain.cn](https://tourisain.cn)
 - **问题反馈 | Issues**: [GitHub Issues](https://github.com/tourisain/weijian/issues)
 
 ---

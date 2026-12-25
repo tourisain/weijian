@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 列表型小组件：纸白圆角底 + 藏青品牌行 + 最近笔记列表 + 底部「新建」行 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/widget_background_shape"
+    android:padding="14dp">
+
+    <!-- 品牌行：手绘图标 + 微简（藏青衬线） -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/widget_icon"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@drawable/ic_widget_note"
+            android:contentDescription="@string/widget_note_description" />
+
+        <TextView
+            android:id="@+id/widget_brand"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:text="微简"
+            android:fontFamily="serif"
+            android:textStyle="bold"
+            android:textColor="#3A4657"
+            android:textSize="12sp"
+            android:letterSpacing="0.08" />
+    </LinearLayout>
+
+    <!-- 最近笔记列表（RemoteViewsService 供数） -->
+    <ListView
+        android:id="@+id/widget_list"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="6dp"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="0dp"
+        android:listSelector="@android:color/transparent" />
+
+    <!-- 空态：没有任何笔记时显示 -->
+    <TextView
+        android:id="@+id/widget_list_empty"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="@string/widget_note_empty"
+        android:textColor="#A6A29A"
+        android:textSize="12sp"
+        android:visibility="gone" />
+
+    <!-- 暖赭细线（RemoteViews 只支持有限几种标签，<View> 不能 inflate，用空 TextView 代替） -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="6dp"
+        android:text=""
+        android:background="#40B98B4E" />
+
+    <!-- 底部：新建笔记（行高 48dp，满足触摸目标） -->
+    <TextView
+        android:id="@+id/widget_add"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:gravity="center_vertical"
+        android:text="@string/widget_note_add"
+        android:fontFamily="serif"
+        android:textStyle="bold"
+        android:textColor="#2F4A6D"
+        android:textSize="14sp" />
+</LinearLayout>

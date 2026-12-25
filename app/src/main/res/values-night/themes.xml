@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MarkdownEditor" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#16161A</item>
+        <item name="android:statusBarColor">#16161A</item>
+        <item name="android:windowBackground">#16161A</item>
+        <!-- Android 12+ 系统开屏暗纸底，避免暗色模式冷启动闪白 -->
+        <item name="android:windowSplashScreenBackground">#16161A</item>
+    </style>
+</resources>

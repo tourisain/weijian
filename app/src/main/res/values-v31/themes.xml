@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MarkdownEditor" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#F7F5EF</item>
+        <item name="android:statusBarColor">#F7F5EF</item>
+        <item name="android:windowBackground">#F7F5EF</item>
+        <!-- 系统启动屏：只留一块纸白底，图标给全透明 ——
+             不先闪一下默认应用图标，再切到自己的逐笔书写动画；
+             底色与 SplashScreen 的纸白一致，切换时不跳色。 -->
+        <item name="android:windowSplashScreenBackground">#FFFFFF</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_no_icon</item>
+    </style>
+</resources>

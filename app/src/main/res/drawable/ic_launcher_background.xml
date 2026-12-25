@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  微简 Launcher 背景层（自适应图标 108dp viewport）
+
+  2026-11-19 换版：配合新图标（米白宣纸底 + 竖排三段墨色笔势）。
+  - 底色宣纸米白 #FBF5EE：取自新图标的纸底原色，前景已抠透明，盖在这层上无缝；
+  - 仍是纯色，不要渐变、不要纹理 —— 底要绝对安静，笔触才显干净；
+  - 开屏动画复用本 drawable 作为纸面底，改这里桌面图标与开屏一起变。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M0,0 L108,0 L108,108 L0,108 Z"
+        android:fillColor="#FBF5EE" />
+</vector>

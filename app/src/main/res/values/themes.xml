@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MarkdownEditor" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#FBFAF8</item>
+        <item name="android:statusBarColor">#FBFAF8</item>
+        <item name="android:windowBackground">#FBFAF8</item>
+        <!-- Android 12+ 系统开屏背景与纸白一致，避免冷启动/页面切换闪色 -->
+        <item name="android:windowSplashScreenBackground">#FBFAF8</item>
+    </style>
+</resources>

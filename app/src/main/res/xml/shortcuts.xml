@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="new_text_note"
+        android:enabled="true"
+        android:icon="@drawable/ic_widget_note"
+        android:shortcutShortLabel="@string/shortcut_new_text"
+        android:shortcutLongLabel="@string/shortcut_new_text">
+        <intent
+            android:action="com.tourisain.weijian.action.CREATE_NOTE"
+            android:targetPackage="com.tourisain.weijian"
+            android:targetClass="com.tourisain.weijian.MainActivity">
+            <extra android:name="create_type" android:value="text" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="new_handwriting_note"
+        android:enabled="true"
+        android:icon="@drawable/ic_widget_note"
+        android:shortcutShortLabel="@string/shortcut_new_handwriting"
+        android:shortcutLongLabel="@string/shortcut_new_handwriting">
+        <intent
+            android:action="com.tourisain.weijian.action.CREATE_NOTE"
+            android:targetPackage="com.tourisain.weijian"
+            android:targetClass="com.tourisain.weijian.MainActivity">
+            <extra android:name="create_type" android:value="handwriting" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="new_image_note"
+        android:enabled="true"
+        android:icon="@drawable/ic_widget_note"
+        android:shortcutShortLabel="@string/shortcut_new_image"
+        android:shortcutLongLabel="@string/shortcut_new_image">
+        <intent
+            android:action="com.tourisain.weijian.action.CREATE_NOTE"
+            android:targetPackage="com.tourisain.weijian"
+            android:targetClass="com.tourisain.weijian.MainActivity">
+            <extra android:name="create_type" android:value="image" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="new_voice_note"
+        android:enabled="true"
+        android:icon="@drawable/ic_widget_note"
+        android:shortcutShortLabel="@string/shortcut_new_voice"
+        android:shortcutLongLabel="@string/shortcut_new_voice">
+        <intent
+            android:action="com.tourisain.weijian.action.CREATE_NOTE"
+            android:targetPackage="com.tourisain.weijian"
+            android:targetClass="com.tourisain.weijian.MainActivity">
+            <extra android:name="create_type" android:value="voice" />
+        </intent>
+    </shortcut>
+</shortcuts>

@@ -39,6 +39,9 @@ captures/
 *.iml
 .idea/
 
+# Worktrees
+.worktrees/
+
 # Keystore files
 *.jks
 *.keystore
